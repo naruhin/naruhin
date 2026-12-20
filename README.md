@@ -1,5 +1,5 @@
 <h1 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=36BCF7&center=true&vCenter=true&width=480&lines=Hi+there!+I'm+Dmytro+👋;Senior+Backend+Engineer;Moving+into+AI+Engineering;Agentic+systems+%7C+Kotlin+%7C+Kafka" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=36BCF7&center=true&vCenter=true&width=480&lines=Hi+there!+I'm+Dmytro+%F0%9F%91%8B;Senior+Backend+Engineer;Moving+into+AI+Engineering;Agentic+systems+%7C+Kotlin+%7C+Kafka" alt="Typing SVG" />
 </h1>
 
 <h3 align="center">
